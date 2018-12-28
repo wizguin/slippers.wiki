@@ -2,7 +2,7 @@
 
 * Home
 
-Getting Started
+**Getting Started**
 
 Downloads
 Installation
