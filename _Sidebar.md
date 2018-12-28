@@ -2,8 +2,8 @@
 
 * Home
 
-**Getting Started**
+### Getting Started
 
-Downloads
-Installation
-Configuration
+* Downloads
+* Installation
+* Configuration
