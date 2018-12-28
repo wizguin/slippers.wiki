@@ -1,1 +1,0 @@
-[Continue to next section](https://github.com/wizguin/slippers/wiki/Downloads)
