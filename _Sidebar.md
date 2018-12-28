@@ -1,9 +1,9 @@
 ## Table of Contents
 
-* Home
+* [Home](https://github.com/wizguin/slippers/wiki)
 
 ### Getting Started
 
-* Downloads
-* Installation
-* Configuration
+* [Downloads](https://github.com/wizguin/slippers/wiki/Downloads)
+* [Installation](https://github.com/wizguin/slippers/wiki/Installation)
+* [Configuration](https://github.com/wizguin/slippers/wiki/Configuration)
