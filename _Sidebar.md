@@ -1,7 +1,9 @@
 Table of Contents
 
 * Home
-* Getting Started
-  * Downloads
-  * Installation
-  * Configuration
+
+Getting Started
+
+Downloads
+Installation
+Configuration
