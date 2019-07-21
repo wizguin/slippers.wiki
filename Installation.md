@@ -2,7 +2,7 @@ This part of the wiki assumes some knowledge on web servers.
 
 ## Installing Python Dependencies
 Run the following command in the Slippers directory:  
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 This should install all the necessary Python dependencies.
 
