@@ -22,7 +22,7 @@ This should install all the necessary Python dependencies.
   </Blizzard>
 </Worlds>
 ```
-You can also add more worlds here if you choose to. If you're using the 2007 client, then the worlds are a little more complex to change, and must be set in the chat___.swf file
+You can also add more worlds here if you choose to. If you're using the 2007 client, then the worlds are a little more complex to change, and must be set in the chat___.swf file.
 
 ## Importing MySQL database
 Next you will need to set up the database, this is done by importing the slippers.sql file found in slippers/www/
