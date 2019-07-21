@@ -6,5 +6,7 @@ To set up a Slippers server you will need the following:
   * Apache/Nginx
   * MySQL
   * PHP >= 5.5.0
+
+If you don't have a web server you can use [XAMPP](https://www.apachefriends.org/download.html) or something similar.
 ***
 [Continue to next section](https://github.com/wizguin/slippers/wiki/Installation)
