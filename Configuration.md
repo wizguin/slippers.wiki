@@ -1,12 +1,14 @@
 ## config.json
 **"world"**  
-In slippers/config.json, you can add worlds under this section, the format is as follows:
+First rename config_example.json (in slippers/config/) to config.json, you can add worlds under this section, the format is as follows:
 ```
-"1":{
-  "host":"127.0.0.1",
-  "port":6114,
-  "maxUsers":100
-}
+"world":{
+  "1":{
+    "host": "127.0.0.1",
+    "port": 6114,
+    "maxUsers": 100
+  }
+},
 ```
 For a local hosted server this will work, the key of the world ("1") is just an ID used by Slippers to identify which server to run.
 
