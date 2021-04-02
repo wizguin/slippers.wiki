@@ -16,8 +16,13 @@ For a local hosted server this will work, the key of the world ("1") is just an 
 Update this section to match your database configuration.
 
 ## login.php
-You'll need to change the following line of php/login.php, so that it matches your database configuration:  
-`$db = new mysqli("127.0.0.1", "root", "password", "slippers");`
+You'll need to change the following lines in php/login.php, so that they match your database configuration:  
+```
+const HOST = "127.0.0.1";
+const USER = "root";
+const PASSWORD = "password";
+const DATABASE = "slippers";
+```
 
 ## setup.xml
 setup.xml, found on the media server, includes most of the game configuration and should already be set up. If you aren't running the server locally you will need to change the world configuration:  
