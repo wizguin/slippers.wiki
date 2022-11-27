@@ -1,6 +1,6 @@
 To set up a Slippers server you will need the following:
 * [Slippers](https://github.com/wizguin/slippers)
-* 2005/2006 media server **or** 2007/2008 media server
+* [2005/2006 media server](https://drive.google.com/drive/folders/1zNzZmpRufCJq-rrw6ea0OrMD-MGySCRa) **or** [2007/2008 media server](https://drive.google.com/drive/folders/1_KGsO7RlQGr5YhJO0RAbvbaUsIJj_taT)
 * [Python 3 with pip](https://www.python.org/downloads/)
 * Web server
   * Apache/Nginx
